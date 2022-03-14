@@ -26,3 +26,7 @@
 ## 5. Follows
 * Users will be able to follow other users and see their posts in their feed. 
 * Users will be able to unfollow other users. 
+
+## 6. Messages
+* Users will be able to send and receive messages from other users. 
+* Users will be able to view messages sent to other users.
