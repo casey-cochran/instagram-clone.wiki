@@ -6,7 +6,18 @@
 * Logged in users are directed to the home page.
 * Logged out users are directed to the home page.
 
-## 2. Spot creation, view Spots, update Spots, delete Spots
-* Only logged in users can create, edit, and delete Spots.
-* Logged out and logged in users are able to view Spots.
-* Logged out users will be prompted to login or signup when trying to perform unauthorized actions on Spots.
+## 2. Post creation, view post feed, edit posts, delete posts.
+* Only logged in users can create, view, edit, and delete posts.
+* Logged out users will be prompted to login or signup when trying to perform unauthorized actions on the website. 
+
+## 3. Post Comments
+* Users will be able to post comments on another users post and view comments made by other users.
+* Users will be able to edit or delete their posted comments. 
+
+## 4. Likes/Dislikes
+* Users will be able to like and unlike a post.
+* Users will also be able to dislike a post and remove their dislike.
+
+## 5. Follows
+* Users will be able to follow other users and see their posts in their feed. 
+* Users will be able to unfollow other users. 
