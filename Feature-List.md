@@ -6,9 +6,14 @@
 * Logged in users are directed to the home page.
 * Logged out users are directed to the home page.
 
-## 2. Post creation, view post feed, edit posts, delete posts.
+## 2. Post creation, view post feed, edit posts, delete posts
 * Only logged in users can create, view, edit, and delete posts.
 * Logged out users will be prompted to login or signup when trying to perform unauthorized actions on the website. 
+
+## 3. Profiles
+* Upon account creation, a user profile will be created.
+* User Profiles bio and images can be edited. 
+* Users will be able to see who they are following and how many people are following them. 
 
 ## 3. Post Comments
 * Users will be able to post comments on another users post and view comments made by other users.
