@@ -1,4 +1,4 @@
-# Feature List
+
 
 ## 1. New account creation, Login, and Guest/Demo Login
 * User can sign up, login, log out.
