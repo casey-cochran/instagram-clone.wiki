@@ -27,3 +27,7 @@
 ## Likes/Dislikes
 * As a user I want to be able to like or dislike a post and undo those actions if accidental like or dislike. 
 * As a user I want to be able to see how many likes or dislikes a post has. 
+
+## Messages
+* As a user I would like to be able to send messages to another user
+* As a user I would like to receive messages from other users. 
