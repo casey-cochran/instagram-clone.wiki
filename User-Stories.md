@@ -2,7 +2,7 @@
 
 * As a new user I would like to be able to signup for an account to access the website. 
 * As a current user I would like to login to view the current feed. 
-* As a current user I would like to be able to view my own profile as well as the profiles of other uses. 
+* As a current user I would like to be able to view my own profile as well as the profiles of other users. 
 * Upon account creation I would like to see my profile created. 
 * As a user I would like to be able to edit my profile bio and image.
 
@@ -28,6 +28,11 @@
 * As a user I want to be able to like or dislike a post and undo those actions if accidental like or dislike. 
 * As a user I want to be able to see how many likes or dislikes a post has. 
 
+## The following features are still in development and not available at this time:
+
 ## Messages
 * As a user I would like to be able to send messages to another user
 * As a user I would like to receive messages from other users. 
+
+## Search
+* As a user I would like to be able to search for other users.
